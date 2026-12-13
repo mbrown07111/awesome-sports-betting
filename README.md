@@ -82,6 +82,7 @@ Maintained by [Ian Alloway](https://github.com/ianalloway). Contributions welcom
 - [Transfermarkt](https://www.transfermarkt.com/) - Player valuations, transfer history, and squad information for soccer leagues globally.
 - [Open Football Data](https://github.com/openfootball) - Free open public domain football data covering leagues, cups, and national teams.
 - [European Soccer Database (Kaggle)](https://www.kaggle.com/datasets/hugomathien/soccer) - 25,000+ matches from 11 European leagues with player attributes from FIFA video games.
+- [OpuAs](https://opuas.kaimoweb.cloud/go/awesome) - Football event-level data API: shot-level xG, player pass networks, and live win probability across 10 competitions, with a free no-key sample endpoint.
 
 ### Other Sports
 
