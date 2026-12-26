@@ -41,6 +41,7 @@ Maintained by [Ian Alloway](https://github.com/ianalloway). Contributions welcom
 - [Betfair Historical Data](https://historicdata.betfair.com/) - Tick-by-tick historical exchange data for backtesting trading strategies.
 - [SportsDataIO](https://sportsdata.io/) - Real-time and historical sports data APIs for odds, scores, projections, and player stats.
 - [OddsPortal](https://www.oddsportal.com/) - Historical odds archive and comparison tool across hundreds of bookmakers.
+- [PaceVault basketball data API](https://pacevault.dev/) - Historical basketball line history at decision points (open, halftime, quarter) across 40+ leagues for point-in-time backtesting, with a free 306-game sample and realtime scores on the top tier.
 
 ## Datasets
 
