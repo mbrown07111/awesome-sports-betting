@@ -25,6 +25,8 @@ Maintained by [Ian Alloway](https://github.com/ianalloway). Contributions welcom
 
 ---
 
+- [Football Data Picks Tools](https://footballdatapicks.com/en/tools/) - Free calculators in six languages: Kelly criterion, expected value, odds conversion, and a corners probability calculator with quarter-line settlement.
+
 ## Odds APIs
 
 *APIs for retrieving live and historical odds across sportsbooks.*
